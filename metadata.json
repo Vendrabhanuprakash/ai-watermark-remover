@@ -1,0 +1,6 @@
+{
+  "name": "ClearFrame",
+  "description": "Zero-limit video watermark remover with interactive box masking, live frame inpainting preview, and H.264 + audio FFmpeg export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
